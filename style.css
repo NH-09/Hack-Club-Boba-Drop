@@ -1,0 +1,15 @@
+img {
+   width: 140px;
+}
+body {
+    text-align: right;
+    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+    font-size: small;
+    background: black;
+    color: red;
+}
+a {
+    color: cyan;
+    font-family: "Arial Narrow";
+    font-size: large;
+}
